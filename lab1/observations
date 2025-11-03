@@ -1,0 +1,39 @@
+STEP 1
+netstat: 
+- prints network connections, routings, stats, addresses
+- troubleshoot network issues by finding network congestion
+ifconfig: 
+- displays status of given network interface
+- check status of network interfaces
+hostname: 
+- printed linux22423
+- identify devices on network
+ping: 
+- pings a network. requires destination address
+- test network connectivity
+traceroute: 
+- displays route the packets take
+- identify network bottlenecks
+telnet:
+- lets users connect to and control remote computers
+- test remote services
+host/dig: 
+- gives domain name system info about hostnames and ip addresses
+- find problems within DNS
+route: 
+- gives routing table
+- diagnose routing problems or adjust routes
+arp: 
+- displays address table with address to ethernet and HWaddress
+- find network issues related to MAC
+
+STEP 2
+NA amazon
+- packet loss: 0%
+- RTT (min, max, avrg): 2.798, 3.150, 5.187
+Asia yahoo.jp
+- packet loss: 2.32558%
+- RTT: 116.56, 116.94, 117.45
+EU parliament
+- packet loss: 0%
+- RTT: 145.54, 151.84, 207.23
